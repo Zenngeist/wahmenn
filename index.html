@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Women's Day Meme 💅</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+  <body>
+    <div id="app">
+      <!-- Page 1: Women's Day Greeting -->
+      <div id="page1" class="page active">
+        <h1 class="main-title">
+          Happy Women's Day<br>
+          <span class="highlight">HOME GIRLS</span> 💅
+        </h1>
+
+        <h2 class="question">Can you drive?</h2>
+
+        <div class="button-container">
+          <button id="yesBtn" class="btn btn-yes">YES</button>
+          <button id="noBtn" class="btn btn-no">NO</button>
+        </div>
+      </div>
+
+      <!-- Page 2: Spelling Challenge -->
+      <div id="page2" class="page">
+        <h2 class="challenge-text">Alright then...</h2>
+        <h1 class="challenge-main">Spell "Accountability"</h1>
+
+        <div class="input-container">
+          <input type="text" id="spellingInput" class="spelling-input" placeholder="Type here...">
+        </div>
+
+        <!-- Lighter Animation -->
+        <div id="lighter" class="lighter">
+          <div class="lighter-body"></div>
+          <div class="lighter-flame"></div>
+        </div>
+
+        <!-- Burn Overlay -->
+        <div id="burnOverlay" class="burn-overlay"></div>
+
+        <!-- Final Message -->
+        <div id="finalMessage" class="final-message">
+          <h1>Yeah... that's what I thought 🔥</h1>
+          <h2>Happy Women's Day HOME GIRLS</h2>
+        </div>
+      </div>
+
+      <!-- Floating Reactions -->
+      <div id="reactionsContainer"></div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
